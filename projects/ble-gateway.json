@@ -3,7 +3,7 @@
   "app": "ble_gateway",
   "name": "BLE Gateway",
   "summary": "Bridges Bluetooth sensors into Signal K",
-  "description": "Scans for Bluetooth Low Energy sensors — temperature, humidity, battery monitors — and forwards their readings to a Signal K server.\n\nRuns on the Waveshare ESP32-P4 boards (BLE via their ESP32-C6 co-processor, which is what two gateways here use in daily service; the PoE-ETH on its cable, the Touch-LCD boards on WiFi) and on the ESP32, S3 and C6. Not on the ESP32-C3: its boards have 4 MB of flash, too little for two copies of the image.\n\nAlso on the Waveshare ESP32-C5 WiFi 6 kit, using its PSRAM: Bluetooth plus WiFi plus the Signal K client does not fit an ESP32-C5's internal RAM alone, so a C5 without PSRAM cannot run it.",
+  "description": "Scans for Bluetooth Low Energy sensors — temperature, humidity, battery monitors — and forwards their readings to a Signal K server.\n\nRuns on the Waveshare ESP32-P4 boards (BLE via their ESP32-C6 co-processor, which is what two gateways here use in daily service; the PoE-ETH on its cable, the Touch-LCD boards on WiFi) and on the ESP32, S3 and C6. The Aptinex IsolPoE, an ESP32 on Ethernet and PoE, has an image of its own. Not on the ESP32-C3: its boards have 4 MB of flash, too little for two copies of the image.\n\nAlso on the Waveshare ESP32-C5 WiFi 6 kit, using its PSRAM: Bluetooth plus WiFi plus the Signal K client does not fit an ESP32-C5's internal RAM alone, so a C5 without PSRAM cannot run it.",
   "repo": "dirkwa/espos-ble-gateway",
   "license": "Apache-2.0",
   "signingKeyId": "b3381b48b9cc9941",
@@ -31,7 +31,17 @@
       "id": "esp32-devkit",
       "target": "esp32",
       "assetSegment": "esp32",
-      "flashMinBytes": 8388608
+      "flashMinBytes": 8388608,
+      "reportsNoBoard": true
+    },
+    {
+      "id": "aptinex-isolpoe",
+      "target": "esp32",
+      "assetSegment": "aptinex-isolpoe",
+      "reportedAs": "Aptinex IsolPoE",
+      "flashMinBytes": 4194304,
+      "support": "tested",
+      "notes": "Its own image, on Ethernet only: WiFi is left out to keep internal RAM for Bluetooth, as the board has no PSRAM, so there is no setup portal and the board takes an address over DHCP. No TLS to Signal K. Set the advertisement buffer (ble.max_pend_ads) to 32."
     },
     {
       "id": "waveshare-esp32-c5-wifi6-kit",
@@ -56,8 +66,8 @@
     }
   ],
   "assets": {
-    "ota": "^ble-gateway-(?<board>esp32[a-z0-9]*)-v?(?<version>[0-9][^-]*)-ota\\.bin$",
-    "merged": "^ble-gateway-(?<board>esp32[a-z0-9]*)-v?(?<version>[0-9][^-]*)-merged\\.bin$"
+    "ota": "^ble-gateway-(?<board>[a-z0-9]+(?:-[a-z0-9]+)*?)-v?(?<version>[0-9][^-]*)-ota\\.bin$",
+    "merged": "^ble-gateway-(?<board>[a-z0-9]+(?:-[a-z0-9]+)*?)-v?(?<version>[0-9][^-]*)-merged\\.bin$"
   },
   "webAssetsBranch": "release-assets",
   "channels": [

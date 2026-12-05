@@ -138,6 +138,25 @@ The cockpit does this for its two P4 panels:
 
 so `p4_cockpit-v1.3.2-7b-merged.bin` resolves to the 7B and nothing else.
 
+A segment may contain hyphens (`aptinex-isolpoe`), and the name needs no chip
+in it: an asset tied to a board takes that board's `target`. The BLE gateway's
+`ble-gateway-aptinex-isolpoe-v1.5.0-ota.bin` is an ESP32 image because the
+`aptinex-isolpoe` board is.
+
+**A device that reports no board.** The Signal K manager knows which board a
+running device is from what its firmware reports in `hardware.board`, joined
+to an entry by `reportedAs`. On a chip with one board, a device that reports
+nothing is that board. On a chip with several, it is withheld every update,
+because it could be any of them. When the image already in the field never
+reported a board and you add a second board for the same chip, that would
+strand every device on the first: give the new board's firmware a name to
+report, declare it as the new board's `reportedAs`, and mark the board whose
+firmware reports none with `"reportsNoBoard": true`. The BLE gateway does this
+for its ESP32 dev kit image beside the Aptinex IsolPoE's. The flag counts only
+while every other board on that chip declares `reportedAs`, so one board that
+declares neither may not be silent too; validation refuses an entry where it
+would be ignored.
+
 With either half missing, no image can be tied to a board, and **every** image
 for that chip is withheld rather than offered as a guess. On a display panel
 the wrong one is usually a black screen, which looks like a hardware fault

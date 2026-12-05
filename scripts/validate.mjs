@@ -174,6 +174,57 @@ for (const file of files) {
       }
     }
   }
+
+  // reportsNoBoard names the board a device that reports none is, on a target
+  // with several. The Signal K manager honours it only where it settles that
+  // (resolve.ts, unreportedBoardOn): on one board per target, not beside
+  // reportedAs, and while every other board on the target declares
+  // reportedAs. Anything else validates, publishes, and quietly leaves the
+  // devices it was written for without updates.
+  {
+    // A blank reportedAs names nothing: the manager trims what a device
+    // reports, so a device reporting blanks counts as silent.
+    const named = (b) => typeof b.reportedAs === "string" && b.reportedAs.trim() !== "";
+    const perTarget = {};
+    for (const b of entry.boards ?? []) (perTarget[b.target] ??= []).push(b);
+    for (const [t, boards] of Object.entries(perTarget)) {
+      const silent = boards.filter((b) => b.reportsNoBoard === true);
+      for (const b of silent.filter((b) => b.reportedAs !== undefined)) {
+        fail(
+          file,
+          `board "${b.id}" declares both reportsNoBoard and reportedAs: its ` +
+            `firmware either reports a board or it does not`,
+        );
+      }
+      if (silent.length > 1) {
+        fail(
+          file,
+          `${silent.map((b) => `"${b.id}"`).join(", ")} all declare ` +
+            `reportsNoBoard on target ${t}: a device that reports no board ` +
+            `could be any of them, so it is offered none`,
+        );
+      }
+      const unnamed = boards.filter((b) => !named(b) && b.reportsNoBoard !== true);
+      if (silent.length === 1 && boards.length > 1 && unnamed.length > 0) {
+        fail(
+          file,
+          `"${silent[0].id}" declares reportsNoBoard on target ${t}, but ` +
+            `${unnamed.map((b) => `"${b.id}"`).join(", ")} declare${unnamed.length === 1 ? "s" : ""} ` +
+            `no reportedAs and may report none as well, so the flag settles ` +
+            `nothing and is ignored`,
+        );
+      }
+      if (silent.length === 0 && boards.length > 1 && unnamed.length > 0) {
+        notes.push(
+          `${file}: ${boards.length} boards share target ${t} and ` +
+            `${unnamed.map((b) => `"${b.id}"`).join(", ")} declare${unnamed.length === 1 ? "s" : ""} ` +
+            `no reportedAs, so a device there that reports no board is ` +
+            `offered no update. If one of them is the board whose firmware ` +
+            `reports none, mark it reportsNoBoard.`,
+        );
+      }
+    }
+  }
 }
 
 const { boards, useCases } = await loadCatalogue(parsed, fail, (n) => notes.push(n));

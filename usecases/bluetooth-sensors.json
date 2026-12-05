@@ -12,6 +12,7 @@
   "reasons": {
     "waveshare-p4-poe-eth": "Wired Ethernet: the radio does nothing but Bluetooth, and one cable powers it.",
     "esp32c6-devkit": "The cheapest way to start.",
-    "waveshare-esp32-c5-wifi6-kit": "Dual-band WiFi: joins a 5 GHz network, which the other boards here cannot."
+    "waveshare-esp32-c5-wifi6-kit": "Dual-band WiFi: joins a 5 GHz network, which the other boards here cannot.",
+    "aptinex-isolpoe": "Ethernet and PoE on a plain ESP32: one cable, and no WiFi to set up."
   }
 }

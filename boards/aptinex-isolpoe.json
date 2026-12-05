@@ -1,0 +1,24 @@
+{
+  "id": "aptinex-isolpoe",
+  "vendor": "Aptinex",
+  "model": "IsolPoE",
+  "name": "Aptinex IsolPoE (ESP32 with Ethernet and PoE)",
+  "target": "esp32",
+  "package": "ESP32-D0WD-V3",
+  "flashBytes": 4194304,
+  "flashSizes": [
+    4194304
+  ],
+  "psramBytes": 0,
+  "usbBridge": {
+    "chip": "CH340",
+    "vid": "1a86",
+    "pid": "7523"
+  },
+  "features": [
+    "wifi",
+    "ble",
+    "ethernet",
+    "poe"
+  ]
+}
