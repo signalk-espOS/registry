@@ -317,7 +317,11 @@ async function esposVersionAt(project, tag) {
   return name === undefined ? undefined : String(name).replace(/^v/, "");
 }
 
-/** The declared board id a captured `board` segment names, or undefined. */
+/**
+ * The declared board id a captured `board` segment names, or undefined.
+ * Without a context it only looks: the build may still be skipped for another
+ * reason, and a warning about its segment would be noise.
+ */
 function boardIdFromSegment(project, segment, context) {
   const wanted = boardSegmentKey(segment);
   if (wanted === NO_BOARD) return undefined;
@@ -325,6 +329,7 @@ function boardIdFromSegment(project, segment, context) {
     (b) => (b.assetSegment ?? "").trim().toLowerCase() === wanted,
   );
   if (hits.length === 1) return hits[0].id;
+  if (context === undefined) return undefined;
   warnings.push(
     `${context}: asset names a board segment "${segment}" that ` +
       (hits.length === 0
@@ -427,8 +432,16 @@ async function resolveProject(project) {
       const merged = mergeds.find((h) => boardSegmentKey(h.board) === key)
         ?.asset;
 
-      const named = targetFromName(ota?.name ?? merged?.name ?? "");
-      let target = named;
+      // An asset tied to a declared board by its segment is for that board's
+      // chip: the registry says so, and the name may carry no chip at all
+      // (ble-gateway-aptinex-isolpoe-v1.5.0-ota.bin) or a chip-like word that
+      // is part of the board's name. Only an asset tied to no board is read
+      // for a chip, and failing that takes the project's only target.
+      const segmentBoard = boardIdFromSegment(project, seg);
+      const boardTarget = (project.boards ?? []).find(
+        (b) => b.id === segmentBoard,
+      )?.target;
+      let target = boardTarget ?? targetFromName(ota?.name ?? merged?.name ?? "");
       if (target === undefined) {
         if (project.targets.length === 1) {
           target = project.targets[0];
