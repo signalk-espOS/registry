@@ -20,21 +20,21 @@
       "target": "esp32c6",
       "assetSegment": "esp32c6",
       "flashMinBytes": 8388608,
-      "notes": "Buy the 8 or 16 MB version, with N8 or N16 in the module's name: on a 4 MB board the update slots are too small for this firmware."
+      "notes": "Buy the 8 or 16 MB version, with N8 or N16 in the module's name: a 4 MB board's update slots are too small for this firmware, or leave it no room to grow."
     },
     {
       "id": "esp32s3-devkit",
       "target": "esp32s3",
       "assetSegment": "esp32s3",
       "flashMinBytes": 8388608,
-      "notes": "Buy the 8 or 16 MB version, with N8 or N16 in the module's name: on a 4 MB board the update slots are too small for this firmware."
+      "notes": "Buy the 8 or 16 MB version, with N8 or N16 in the module's name: a 4 MB board's update slots are too small for this firmware, or leave it no room to grow."
     },
     {
       "id": "esp32-devkit",
       "target": "esp32",
       "assetSegment": "esp32",
       "flashMinBytes": 8388608,
-      "notes": "Buy the 8 or 16 MB version, with N8 or N16 in the module's name: on a 4 MB board the update slots are too small for this firmware."
+      "notes": "Buy the 8 or 16 MB version, with N8 or N16 in the module's name: a 4 MB board's update slots are too small for this firmware, or leave it no room to grow."
     },
     {
       "id": "waveshare-esp32-c5-wifi6-kit",
