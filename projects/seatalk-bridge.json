@@ -1,0 +1,39 @@
+{
+  "id": "seatalk-bridge",
+  "app": "seatalk_bridge",
+  "name": "SeaTalk Bridge",
+  "summary": "Bridges Raymarine SeaTalk 1 instruments and autopilots to Signal K over Wi-Fi, in both directions",
+  "description": "Connects legacy Raymarine / Autohelm SeaTalk 1 instruments (ST50/ST60 displays, depth, wind, log, compass, GPS, autopilots) to Signal K. Depth, wind, speed, log, water temperature, SOG/COG, heading, rudder angle, position, date/time, variation and waypoint navigation go both ways; autopilot status, alarms and man overboard come in as Signal K data and notifications. In the default auto mode it only sends a value onto the bus when no SeaTalk instrument already does, and it shares the bus politely with collision detection.\n\nNeeds a 12 V to 3.3 V SeaTalk interface between the board and the yellow DATA wire: never connect DATA to a GPIO directly. The project docs have an optocoupler schematic. Pins are set on the device's settings page.",
+  "repo": "marcelrv/espos-seatalk-bridge",
+  "homepage": "https://github.com/marcelrv/espos-seatalk-bridge#readme",
+  "license": "Apache-2.0",
+  "signingKeyId": "54c9c448f626ae62",
+  "targets": [
+    "esp32",
+    "esp32s3"
+  ],
+  "boards": [
+    {
+      "id": "esp32s3-devkit",
+      "target": "esp32s3",
+      "assetSegment": "esp32s3",
+      "notes": "Wire the SeaTalk interface to GPIO 13 (RX) and GPIO 12 (TX), as on the ESP32-S3 SuperMini, or set other pins in the settings.",
+      "support": "tested"
+    },
+    {
+      "id": "esp32-devkit",
+      "target": "esp32",
+      "assetSegment": "esp32",
+      "notes": "Wire the SeaTalk interface to GPIO 32 (RX) and GPIO 33 (TX), as on the DevKit V1, or set other pins in the settings.",
+      "support": "builds"
+    }
+  ],
+  "assets": {
+    "ota": "^seatalk-bridge-(?<board>esp32[a-z0-9]*)-v?(?<version>[0-9][^-]*)-ota\\.bin$",
+    "merged": "^seatalk-bridge-(?<board>esp32[a-z0-9]*)-v?(?<version>[0-9][^-]*)-merged\\.bin$"
+  },
+  "webAssetsBranch": "release-assets",
+  "channels": [
+    "stable"
+  ]
+}
