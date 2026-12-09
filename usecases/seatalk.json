@@ -1,0 +1,10 @@
+{
+  "id": "seatalk",
+  "title": "Connect Raymarine SeaTalk 1 instruments",
+  "summary": "Your SeaTalk 1 instruments and autopilot in Signal K, and Signal K data on the SeaTalk bus.",
+  "order": 7,
+  "projects": [
+    "seatalk-bridge"
+  ],
+  "description": "The SeaTalk bridge connects older Raymarine and Autohelm instruments (ST50, ST60, autopilots) to Signal K over Wi-Fi. It needs a small 12 V to 3.3 V interface between the board and the SeaTalk DATA wire."
+}
