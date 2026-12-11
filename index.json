@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11T06:58:26.274Z",
+  "updated": "2026-12-11T07:01:20.037Z",
   "esposLatest": "0.40.0",
   "projects": [
     {
@@ -315,7 +315,7 @@
       "app": "ble_gateway",
       "name": "BLE Gateway",
       "summary": "Bridges Bluetooth sensors into Signal K",
-      "description": "Scans for Bluetooth Low Energy sensors — temperature, humidity, battery monitors — and forwards their readings to a Signal K server.\n\nRuns on the Waveshare ESP32-P4 boards (BLE via their ESP32-C6 co-processor, which is what two gateways here use in daily service; the PoE-ETH on its cable, the Touch-LCD boards on WiFi) and on the ESP32, S3 and C6. Not on the ESP32-C3: its boards have 4 MB of flash, too little for two copies of the image.\n\nAlso on the Waveshare ESP32-C5 WiFi 6 kit, using its PSRAM: Bluetooth plus WiFi plus the Signal K client does not fit an ESP32-C5's internal RAM alone, so a C5 without PSRAM cannot run it.",
+      "description": "Scans for Bluetooth Low Energy sensors — temperature, humidity, battery monitors — and forwards their readings to a Signal K server.\n\nRuns on the Waveshare ESP32-P4 boards (BLE via their ESP32-C6 co-processor, which is what two gateways here use in daily service; the PoE-ETH on its cable, the Touch-LCD boards on WiFi) and on the ESP32, S3 and C6. The ESP32 and S3 run on 4 MB boards too; the C6 needs 8 MB. Not on the ESP32-C3: its boards have 4 MB of flash, too little for two copies of the image.\n\nAlso on the Waveshare ESP32-C5 WiFi 6 kit, using its PSRAM: Bluetooth plus WiFi plus the Signal K client does not fit an ESP32-C5's internal RAM alone, so a C5 without PSRAM cannot run it.",
       "repo": "dirkwa/espos-ble-gateway",
       "license": "Apache-2.0",
       "signingKeyId": "b3381b48b9cc9941",
@@ -339,16 +339,16 @@
           "id": "esp32s3-devkit",
           "target": "esp32s3",
           "assetSegment": "esp32s3",
-          "flashMinBytes": 8388608,
-          "notes": "Buy the 8 or 16 MB version, with N8 or N16 in the module's name: a 4 MB board's update slots are too small for this firmware, or leave it no room to grow.",
+          "flashMinBytes": 4194304,
+          "notes": "Runs on 4 MB with updates over WiFi, but the firmware nearly fills a 4 MB board's update slot, so the 8 or 16 MB version (N8 or N16 in the module's name) leaves it room to grow.",
           "name": "ESP32-S3 development board"
         },
         {
           "id": "esp32-devkit",
           "target": "esp32",
           "assetSegment": "esp32",
-          "flashMinBytes": 8388608,
-          "notes": "Needs chip revision 3 or later for signed updates, which every ESP32-WROOM-32E and WROVER-E module has. Buy the 8 or 16 MB version, with N8 or N16 in the module's name: a 4 MB board's update slots are too small for this firmware, or leave it no room to grow.",
+          "flashMinBytes": 4194304,
+          "notes": "Needs chip revision 3 or later for signed updates, which every ESP32-WROOM-32E and WROVER-E module has. Runs on 4 MB with updates over WiFi, but the firmware nearly fills a 4 MB board's update slot, so the 8 or 16 MB version (N8 or N16 in the module's name) leaves it room to grow.",
           "name": "ESP32 development board"
         },
         {
