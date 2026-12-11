@@ -27,14 +27,14 @@
       "target": "esp32s3",
       "assetSegment": "esp32s3",
       "flashMinBytes": 4194304,
-      "notes": "Runs on 4 MB with updates over WiFi, but the firmware fills 93% of a 4 MB board's update slot, so the 8 or 16 MB version (N8 or N16 in the module's name) leaves it room to grow."
+      "notes": "Runs on 4 MB with updates over WiFi, but the firmware nearly fills a 4 MB board's update slot, so the 8 or 16 MB version (N8 or N16 in the module's name) leaves it room to grow."
     },
     {
       "id": "esp32-devkit",
       "target": "esp32",
       "assetSegment": "esp32",
       "flashMinBytes": 4194304,
-      "notes": "Runs on 4 MB with updates over WiFi, but the firmware fills 93% of a 4 MB board's update slot, so the 8 or 16 MB version (N8 or N16 in the module's name) leaves it room to grow."
+      "notes": "Runs on 4 MB with updates over WiFi, but the firmware nearly fills a 4 MB board's update slot, so the 8 or 16 MB version (N8 or N16 in the module's name) leaves it room to grow."
     },
     {
       "id": "waveshare-esp32-c5-wifi6-kit",
