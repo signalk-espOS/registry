@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-13T09:53:12.890Z",
+  "updated": "2026-12-14T15:45:43.421Z",
   "esposLatest": "0.42.0",
   "projects": [
     {
@@ -5326,7 +5326,7 @@
           "id": "ble-gateway",
           "name": "BLE Gateway",
           "boardId": "esp32-devkit",
-          "downloads": 52
+          "downloads": 54
         },
         {
           "id": "nmea-gateway",
@@ -5390,7 +5390,7 @@
           "id": "ble-gateway",
           "name": "BLE Gateway",
           "boardId": "esp32c6-devkit",
-          "downloads": 52
+          "downloads": 54
         },
         {
           "id": "zigbee-coordinator",
@@ -5431,7 +5431,7 @@
           "id": "ble-gateway",
           "name": "BLE Gateway",
           "boardId": "esp32s3-devkit",
-          "downloads": 52
+          "downloads": 54
         },
         {
           "id": "nmea-gateway",
@@ -5567,7 +5567,7 @@
           "name": "BLE Gateway",
           "boardId": "waveshare-esp32-c5-wifi6-kit",
           "support": "tested",
-          "downloads": 21
+          "downloads": 23
         },
         {
           "id": "nmea-gateway",
@@ -5618,7 +5618,7 @@
           "name": "BLE Gateway",
           "boardId": "waveshare-p4-poe",
           "support": "tested",
-          "downloads": 18
+          "downloads": 19
         },
         {
           "id": "nmea-gateway",
@@ -5665,7 +5665,7 @@
           "name": "BLE Gateway",
           "boardId": "waveshare-p4-poe",
           "support": "tested",
-          "downloads": 18
+          "downloads": 19
         }
       ]
     },
@@ -5688,7 +5688,7 @@
           "name": "BLE Gateway",
           "boardId": "waveshare-p4-poe",
           "support": "tested",
-          "downloads": 18
+          "downloads": 19
         }
       ]
     },
@@ -5775,7 +5775,7 @@
           "id": "waveshare-esp32-c5-wifi6-kit",
           "name": "Waveshare ESP32-C5 dual-band WiFi 6 development board",
           "fits": true,
-          "downloads": 21,
+          "downloads": 23,
           "support": "tested",
           "reason": "Dual-band WiFi: joins a 5 GHz network, which the other boards here cannot."
         },
@@ -5783,7 +5783,7 @@
           "id": "waveshare-p4-poe-eth",
           "name": "Waveshare ESP32-P4 Ethernet board with PoE",
           "fits": true,
-          "downloads": 18,
+          "downloads": 19,
           "support": "tested",
           "reason": "Wired Ethernet: the radio does nothing but Bluetooth, and one cable powers it."
         },
@@ -5791,34 +5791,34 @@
           "id": "waveshare-p4-touch-7b",
           "name": "Waveshare ESP32-P4 7-inch touch display (7B, 1024x600)",
           "fits": true,
-          "downloads": 18,
+          "downloads": 19,
           "support": "tested"
         },
         {
           "id": "waveshare-p4-touch-x-7",
           "name": "Waveshare ESP32-P4 7-inch touch display (X series, 720x1280)",
           "fits": true,
-          "downloads": 18,
+          "downloads": 19,
           "support": "tested"
         },
         {
           "id": "esp32c6-devkit",
           "name": "ESP32-C6 development board",
           "fits": true,
-          "downloads": 52,
+          "downloads": 54,
           "reason": "The cheapest way to start: get the 8 MB version (N8 in the name), as the gateway does not fit in 4 MB."
         },
         {
           "id": "esp32-devkit",
           "name": "ESP32 development board",
           "fits": true,
-          "downloads": 52
+          "downloads": 54
         },
         {
           "id": "esp32s3-devkit",
           "name": "ESP32-S3 development board",
           "fits": true,
-          "downloads": 52
+          "downloads": 54
         }
       ]
     },
