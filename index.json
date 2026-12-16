@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T03:06:04.387Z",
-  "esposLatest": "0.42.0",
+  "updated": "2026-12-16T06:37:42.367Z",
+  "esposLatest": "0.42.1",
   "projects": [
     {
       "id": "8relay",
@@ -5642,7 +5642,7 @@
           "name": "P4 Cockpit",
           "boardId": "waveshare-p4-touch-7b",
           "support": "tested",
-          "downloads": 62
+          "downloads": 64
         },
         {
           "id": "ble-gateway",
@@ -5689,7 +5689,7 @@
           "id": "cockpit",
           "name": "P4 Cockpit",
           "boardId": "waveshare-p4-touch-x-7",
-          "downloads": 63
+          "downloads": 65
         },
         {
           "id": "ble-gateway",
@@ -5772,7 +5772,7 @@
           "id": "waveshare-p4-touch-7b",
           "name": "Waveshare ESP32-P4 7-inch touch display (7B, 1024x600)",
           "fits": true,
-          "downloads": 62,
+          "downloads": 64,
           "support": "tested"
         },
         {
@@ -5786,7 +5786,7 @@
           "id": "waveshare-p4-touch-x-7",
           "name": "Waveshare ESP32-P4 7-inch touch display (X series, 720x1280)",
           "fits": true,
-          "downloads": 63
+          "downloads": 65
         }
       ]
     },
@@ -5891,14 +5891,14 @@
           "id": "waveshare-p4-touch-7b",
           "name": "Waveshare ESP32-P4 7-inch touch display (7B, 1024x600)",
           "fits": true,
-          "downloads": 72,
+          "downloads": 74,
           "support": "tested"
         },
         {
           "id": "waveshare-p4-touch-x-7",
           "name": "Waveshare ESP32-P4 7-inch touch display (X series, 720x1280)",
           "fits": false,
-          "downloads": 63
+          "downloads": 65
         },
         {
           "id": "esp32-devkit",
