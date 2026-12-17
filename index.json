@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated": "2026-12-16T19:48:32.366Z",
-  "esposLatest": "0.42.2",
+  "updated": "2026-12-17T13:17:37.365Z",
+  "esposLatest": "0.43.0",
   "projects": [
     {
       "id": "8relay",
@@ -4278,6 +4278,87 @@
       ],
       "releases": [
         {
+          "version": "0.9.1",
+          "tag": "v0.9.1",
+          "espos": "0.42.1",
+          "channel": "stable",
+          "publishedAt": "2026-12-17T10:36:09Z",
+          "notes": "bump espOS to v0.42.1 (#79) (766f26e)",
+          "notesUrl": "https://github.com/marcelrv/espos-seatalk-bridge/releases/tag/v0.9.1",
+          "builds": [
+            {
+              "target": "esp32",
+              "boardId": "esp32-devkit",
+              "otaUrl": "https://github.com/marcelrv/espos-seatalk-bridge/releases/download/v0.9.1/seatalk-bridge-esp32-v0.9.1-ota.bin",
+              "otaWebUrl": "https://raw.githubusercontent.com/marcelrv/espos-seatalk-bridge/release-assets/v0.9.1/seatalk-bridge-esp32-v0.9.1-ota.bin",
+              "otaBytes": 1445888,
+              "otaSha256": "d9530f6ed60f95f49f484bea6483a9e955d1feeb8216d41b670aa011718b0f82",
+              "mergedUrl": "https://github.com/marcelrv/espos-seatalk-bridge/releases/download/v0.9.1/seatalk-bridge-esp32-v0.9.1-merged.bin",
+              "mergedWebUrl": "https://raw.githubusercontent.com/marcelrv/espos-seatalk-bridge/release-assets/v0.9.1/seatalk-bridge-esp32-v0.9.1-merged.bin",
+              "mergedBytes": 4128768,
+              "mergedSha256": "e917448bb459fbf5fd3e63c0c7909348e2b76680c3c5b53977fff76a71f58a85",
+              "mergedByFlash": [
+                {
+                  "flashBytes": 4194304,
+                  "url": "https://github.com/marcelrv/espos-seatalk-bridge/releases/download/v0.9.1/seatalk-bridge-esp32-v0.9.1-merged-4mb.bin",
+                  "webUrl": "https://raw.githubusercontent.com/marcelrv/espos-seatalk-bridge/release-assets/v0.9.1/seatalk-bridge-esp32-v0.9.1-merged-4mb.bin",
+                  "bytes": 4128768,
+                  "sha256": "e917448bb459fbf5fd3e63c0c7909348e2b76680c3c5b53977fff76a71f58a85"
+                },
+                {
+                  "flashBytes": 8388608,
+                  "url": "https://github.com/marcelrv/espos-seatalk-bridge/releases/download/v0.9.1/seatalk-bridge-esp32-v0.9.1-merged-8mb.bin",
+                  "webUrl": "https://raw.githubusercontent.com/marcelrv/espos-seatalk-bridge/release-assets/v0.9.1/seatalk-bridge-esp32-v0.9.1-merged-8mb.bin",
+                  "bytes": 8323072,
+                  "sha256": "73802117fce021cb99d420b5047b0dac96600d5924a4505dd4ece8bfc4380909"
+                },
+                {
+                  "flashBytes": 16777216,
+                  "url": "https://github.com/marcelrv/espos-seatalk-bridge/releases/download/v0.9.1/seatalk-bridge-esp32-v0.9.1-merged-16mb.bin",
+                  "webUrl": "https://raw.githubusercontent.com/marcelrv/espos-seatalk-bridge/release-assets/v0.9.1/seatalk-bridge-esp32-v0.9.1-merged-16mb.bin",
+                  "bytes": 15728640,
+                  "sha256": "4e15ea854f9949655360c0602fdce306f797a00077c1bf5aedf5f057d67947a4"
+                }
+              ]
+            },
+            {
+              "target": "esp32s3",
+              "boardId": "esp32s3-devkit",
+              "otaUrl": "https://github.com/marcelrv/espos-seatalk-bridge/releases/download/v0.9.1/seatalk-bridge-esp32s3-v0.9.1-ota.bin",
+              "otaWebUrl": "https://raw.githubusercontent.com/marcelrv/espos-seatalk-bridge/release-assets/v0.9.1/seatalk-bridge-esp32s3-v0.9.1-ota.bin",
+              "otaBytes": 1511424,
+              "otaSha256": "f21a9bba282687931ca8722f124a2aa0ab5c975ef66a2db4759e5193c577e80e",
+              "mergedUrl": "https://github.com/marcelrv/espos-seatalk-bridge/releases/download/v0.9.1/seatalk-bridge-esp32s3-v0.9.1-merged.bin",
+              "mergedWebUrl": "https://raw.githubusercontent.com/marcelrv/espos-seatalk-bridge/release-assets/v0.9.1/seatalk-bridge-esp32s3-v0.9.1-merged.bin",
+              "mergedBytes": 4128768,
+              "mergedSha256": "8cfc982c209367593215251bf9db6f4ad7f3531e68629189c9f26cc1f96e39f9",
+              "mergedByFlash": [
+                {
+                  "flashBytes": 4194304,
+                  "url": "https://github.com/marcelrv/espos-seatalk-bridge/releases/download/v0.9.1/seatalk-bridge-esp32s3-v0.9.1-merged-4mb.bin",
+                  "webUrl": "https://raw.githubusercontent.com/marcelrv/espos-seatalk-bridge/release-assets/v0.9.1/seatalk-bridge-esp32s3-v0.9.1-merged-4mb.bin",
+                  "bytes": 4128768,
+                  "sha256": "8cfc982c209367593215251bf9db6f4ad7f3531e68629189c9f26cc1f96e39f9"
+                },
+                {
+                  "flashBytes": 8388608,
+                  "url": "https://github.com/marcelrv/espos-seatalk-bridge/releases/download/v0.9.1/seatalk-bridge-esp32s3-v0.9.1-merged-8mb.bin",
+                  "webUrl": "https://raw.githubusercontent.com/marcelrv/espos-seatalk-bridge/release-assets/v0.9.1/seatalk-bridge-esp32s3-v0.9.1-merged-8mb.bin",
+                  "bytes": 8323072,
+                  "sha256": "1cb9aa3f4d92cd635c88293a0c0095065dede90ef95b4306cc6bcf42ae245614"
+                },
+                {
+                  "flashBytes": 16777216,
+                  "url": "https://github.com/marcelrv/espos-seatalk-bridge/releases/download/v0.9.1/seatalk-bridge-esp32s3-v0.9.1-merged-16mb.bin",
+                  "webUrl": "https://raw.githubusercontent.com/marcelrv/espos-seatalk-bridge/release-assets/v0.9.1/seatalk-bridge-esp32s3-v0.9.1-merged-16mb.bin",
+                  "bytes": 15728640,
+                  "sha256": "f8e6f5438aa9927441fee1ffc05838d4b68886dcd9483d037faa976640dca5b9"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "version": "0.9.0",
           "tag": "v0.9.0",
           "espos": "0.39.0",
@@ -4452,32 +4533,27 @@
               "target": "esp32",
               "boardId": "esp32-devkit",
               "otaUrl": "https://github.com/marcelrv/espos-seatalk-bridge/releases/download/v0.7.1/seatalk-bridge-esp32-v0.7.1-ota.bin",
-              "otaWebUrl": "https://raw.githubusercontent.com/marcelrv/espos-seatalk-bridge/release-assets/v0.7.1/seatalk-bridge-esp32-v0.7.1-ota.bin",
               "otaBytes": 1445888,
               "otaSha256": "5cf0039d738df5face3842a72fe5fca6d4fdc667384b2b7de71098bbec182824",
               "mergedUrl": "https://github.com/marcelrv/espos-seatalk-bridge/releases/download/v0.7.1/seatalk-bridge-esp32-v0.7.1-merged.bin",
-              "mergedWebUrl": "https://raw.githubusercontent.com/marcelrv/espos-seatalk-bridge/release-assets/v0.7.1/seatalk-bridge-esp32-v0.7.1-merged.bin",
               "mergedBytes": 4128768,
               "mergedSha256": "fd151db7780551bbe0299151aeba8668ebbcfbc8775a19f3509ea59bd895a414",
               "mergedByFlash": [
                 {
                   "flashBytes": 4194304,
                   "url": "https://github.com/marcelrv/espos-seatalk-bridge/releases/download/v0.7.1/seatalk-bridge-esp32-v0.7.1-merged-4mb.bin",
-                  "webUrl": "https://raw.githubusercontent.com/marcelrv/espos-seatalk-bridge/release-assets/v0.7.1/seatalk-bridge-esp32-v0.7.1-merged-4mb.bin",
                   "bytes": 4128768,
                   "sha256": "fd151db7780551bbe0299151aeba8668ebbcfbc8775a19f3509ea59bd895a414"
                 },
                 {
                   "flashBytes": 8388608,
                   "url": "https://github.com/marcelrv/espos-seatalk-bridge/releases/download/v0.7.1/seatalk-bridge-esp32-v0.7.1-merged-8mb.bin",
-                  "webUrl": "https://raw.githubusercontent.com/marcelrv/espos-seatalk-bridge/release-assets/v0.7.1/seatalk-bridge-esp32-v0.7.1-merged-8mb.bin",
                   "bytes": 8323072,
                   "sha256": "f43e57d0f3dcb329952622c0774277a29380a98564a5d9ad5497e602aedf1882"
                 },
                 {
                   "flashBytes": 16777216,
                   "url": "https://github.com/marcelrv/espos-seatalk-bridge/releases/download/v0.7.1/seatalk-bridge-esp32-v0.7.1-merged-16mb.bin",
-                  "webUrl": "https://raw.githubusercontent.com/marcelrv/espos-seatalk-bridge/release-assets/v0.7.1/seatalk-bridge-esp32-v0.7.1-merged-16mb.bin",
                   "bytes": 15728640,
                   "sha256": "ef80d752b48ee171c2703660df22db7ab3301f6e97175f4f82de6588c08e0662"
                 }
@@ -4487,32 +4563,27 @@
               "target": "esp32s3",
               "boardId": "esp32s3-devkit",
               "otaUrl": "https://github.com/marcelrv/espos-seatalk-bridge/releases/download/v0.7.1/seatalk-bridge-esp32s3-v0.7.1-ota.bin",
-              "otaWebUrl": "https://raw.githubusercontent.com/marcelrv/espos-seatalk-bridge/release-assets/v0.7.1/seatalk-bridge-esp32s3-v0.7.1-ota.bin",
               "otaBytes": 1445888,
               "otaSha256": "f7b3674fa0ded2ff63b970f5fb64af4d2c815e4bb8f6a73504d883a231ba0ca8",
               "mergedUrl": "https://github.com/marcelrv/espos-seatalk-bridge/releases/download/v0.7.1/seatalk-bridge-esp32s3-v0.7.1-merged.bin",
-              "mergedWebUrl": "https://raw.githubusercontent.com/marcelrv/espos-seatalk-bridge/release-assets/v0.7.1/seatalk-bridge-esp32s3-v0.7.1-merged.bin",
               "mergedBytes": 4128768,
               "mergedSha256": "07e0dd4c077601d1a7950c95e38ca5a46dd11bd6a6dfec96a26d4a6f70f6902a",
               "mergedByFlash": [
                 {
                   "flashBytes": 4194304,
                   "url": "https://github.com/marcelrv/espos-seatalk-bridge/releases/download/v0.7.1/seatalk-bridge-esp32s3-v0.7.1-merged-4mb.bin",
-                  "webUrl": "https://raw.githubusercontent.com/marcelrv/espos-seatalk-bridge/release-assets/v0.7.1/seatalk-bridge-esp32s3-v0.7.1-merged-4mb.bin",
                   "bytes": 4128768,
                   "sha256": "07e0dd4c077601d1a7950c95e38ca5a46dd11bd6a6dfec96a26d4a6f70f6902a"
                 },
                 {
                   "flashBytes": 8388608,
                   "url": "https://github.com/marcelrv/espos-seatalk-bridge/releases/download/v0.7.1/seatalk-bridge-esp32s3-v0.7.1-merged-8mb.bin",
-                  "webUrl": "https://raw.githubusercontent.com/marcelrv/espos-seatalk-bridge/release-assets/v0.7.1/seatalk-bridge-esp32s3-v0.7.1-merged-8mb.bin",
                   "bytes": 8323072,
                   "sha256": "aa3822c83e62b3d49e9f6b7c82cf3f2294db9d8e59e4364eaa2a1a3c4f120be0"
                 },
                 {
                   "flashBytes": 16777216,
                   "url": "https://github.com/marcelrv/espos-seatalk-bridge/releases/download/v0.7.1/seatalk-bridge-esp32s3-v0.7.1-merged-16mb.bin",
-                  "webUrl": "https://raw.githubusercontent.com/marcelrv/espos-seatalk-bridge/release-assets/v0.7.1/seatalk-bridge-esp32s3-v0.7.1-merged-16mb.bin",
                   "bytes": 15728640,
                   "sha256": "a9b4109b3e560937a1b0ca8a6b4f80ac134bd7fe34736894bc2818f2804f0621"
                 }
@@ -5416,7 +5487,7 @@
           "name": "SeaTalk Bridge",
           "boardId": "esp32-devkit",
           "support": "builds",
-          "downloads": 9
+          "downloads": 10
         }
       ]
     },
@@ -5473,7 +5544,7 @@
           "name": "Zigbee Coordinator",
           "boardId": "esp32c6-devkit",
           "support": "builds",
-          "downloads": 21
+          "downloads": 22
         },
         {
           "id": "nmea-gateway",
@@ -5521,7 +5592,7 @@
           "name": "SeaTalk Bridge",
           "boardId": "esp32s3-devkit",
           "support": "tested",
-          "downloads": 12
+          "downloads": 13
         }
       ]
     },
@@ -5636,7 +5707,7 @@
           "name": "Zigbee Coordinator",
           "boardId": "waveshare-esp32-c5-wifi6-kit",
           "support": "builds",
-          "downloads": 31
+          "downloads": 34
         },
         {
           "id": "ble-gateway",
@@ -5996,14 +6067,14 @@
           "id": "waveshare-esp32-c5-wifi6-kit",
           "name": "Waveshare ESP32-C5 dual-band WiFi 6 development board",
           "fits": true,
-          "downloads": 31,
+          "downloads": 34,
           "support": "builds"
         },
         {
           "id": "esp32c6-devkit",
           "name": "ESP32-C6 development board",
           "fits": true,
-          "downloads": 21,
+          "downloads": 22,
           "support": "builds"
         }
       ]
@@ -6044,14 +6115,14 @@
           "id": "esp32s3-devkit",
           "name": "ESP32-S3 development board",
           "fits": true,
-          "downloads": 12,
+          "downloads": 13,
           "support": "tested"
         },
         {
           "id": "esp32-devkit",
           "name": "ESP32 development board",
           "fits": true,
-          "downloads": 9,
+          "downloads": 10,
           "support": "builds"
         }
       ]
