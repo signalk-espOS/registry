@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T22:55:37.354Z",
+  "updated": "2026-12-19T00:36:14.470Z",
   "esposLatest": "0.43.0",
   "projects": [
     {
@@ -5589,7 +5589,7 @@
           "name": "Zigbee Coordinator",
           "boardId": "esp32c6-devkit",
           "support": "builds",
-          "downloads": 22
+          "downloads": 23
         },
         {
           "id": "nmea-gateway",
@@ -5752,7 +5752,7 @@
           "name": "Zigbee Coordinator",
           "boardId": "waveshare-esp32-c5-wifi6-kit",
           "support": "builds",
-          "downloads": 34
+          "downloads": 38
         },
         {
           "id": "ble-gateway",
@@ -6112,14 +6112,14 @@
           "id": "waveshare-esp32-c5-wifi6-kit",
           "name": "Waveshare ESP32-C5 dual-band WiFi 6 development board",
           "fits": true,
-          "downloads": 34,
+          "downloads": 38,
           "support": "builds"
         },
         {
           "id": "esp32c6-devkit",
           "name": "ESP32-C6 development board",
           "fits": true,
-          "downloads": 22,
+          "downloads": 23,
           "support": "builds"
         }
       ]
