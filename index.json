@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-19T06:21:43.457Z",
+  "updated": "2026-12-20T06:28:55.538Z",
   "esposLatest": "0.44.0",
   "projects": [
     {
@@ -5518,7 +5518,7 @@
           "id": "ble-gateway",
           "name": "BLE Gateway",
           "boardId": "esp32-devkit",
-          "downloads": 54
+          "downloads": 55
         },
         {
           "id": "nmea-gateway",
@@ -5994,17 +5994,17 @@
           "support": "tested"
         },
         {
+          "id": "esp32-devkit",
+          "name": "ESP32 development board",
+          "fits": true,
+          "downloads": 55
+        },
+        {
           "id": "esp32c6-devkit",
           "name": "ESP32-C6 development board",
           "fits": true,
           "downloads": 54,
           "reason": "The cheapest way to start: get the 8 MB version (N8 in the name), as the gateway does not fit in 4 MB."
-        },
-        {
-          "id": "esp32-devkit",
-          "name": "ESP32 development board",
-          "fits": true,
-          "downloads": 54
         },
         {
           "id": "esp32s3-devkit",
