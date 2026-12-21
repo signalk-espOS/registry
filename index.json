@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T06:28:55.538Z",
+  "updated": "2026-12-21T00:56:46.229Z",
   "esposLatest": "0.44.0",
   "projects": [
     {
@@ -2117,6 +2117,41 @@
       "official": true,
       "releases": [
         {
+          "version": "1.12.3",
+          "tag": "v1.12.3",
+          "espos": "0.44.0",
+          "channel": "stable",
+          "publishedAt": "2026-12-21T00:47:56Z",
+          "notes": "<!-- Release notes generated using configuration in .github/release.yml at main -->",
+          "notesUrl": "https://github.com/dirkwa/espos-p4-cockpit/releases/tag/v1.12.3",
+          "builds": [
+            {
+              "target": "esp32p4",
+              "boardId": "waveshare-p4-touch-7b",
+              "otaUrl": "https://github.com/dirkwa/espos-p4-cockpit/releases/download/v1.12.3/p4_cockpit-v1.12.3-7b-ota.bin",
+              "otaWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-p4-cockpit/release-assets/v1.12.3/p4_cockpit-v1.12.3-7b-ota.bin",
+              "otaBytes": 3084288,
+              "otaSha256": "ed4db1a11703c2fb0cbca5bd0dd407df63248d81661e6e00a50db68388c3dd4b",
+              "mergedUrl": "https://github.com/dirkwa/espos-p4-cockpit/releases/download/v1.12.3/p4_cockpit-v1.12.3-7b-merged.bin",
+              "mergedWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-p4-cockpit/release-assets/v1.12.3/p4_cockpit-v1.12.3-7b-merged.bin",
+              "mergedBytes": 15036742,
+              "mergedSha256": "a2d1b615152c325b28eb7c1eeec60994c02aa21b131625e2d97334cd5ed4fc29"
+            },
+            {
+              "target": "esp32p4",
+              "boardId": "waveshare-p4-touch-x-7",
+              "otaUrl": "https://github.com/dirkwa/espos-p4-cockpit/releases/download/v1.12.3/p4_cockpit-v1.12.3-x7-ota.bin",
+              "otaWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-p4-cockpit/release-assets/v1.12.3/p4_cockpit-v1.12.3-x7-ota.bin",
+              "otaBytes": 3149824,
+              "otaSha256": "7355b753975f65ce9321f455b6a4ee6117afa4c75eb601726d6104287128b4ec",
+              "mergedUrl": "https://github.com/dirkwa/espos-p4-cockpit/releases/download/v1.12.3/p4_cockpit-v1.12.3-x7-merged.bin",
+              "mergedWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-p4-cockpit/release-assets/v1.12.3/p4_cockpit-v1.12.3-x7-merged.bin",
+              "mergedBytes": 15036742,
+              "mergedSha256": "a5b21a8925c098e39e84122a773b58975894cf5ebbe4d500962afe59b89c52f8"
+            }
+          ]
+        },
+        {
           "version": "1.12.2",
           "tag": "v1.12.2",
           "espos": "0.42.0",
@@ -2199,11 +2234,9 @@
               "target": "esp32p4",
               "boardId": "waveshare-p4-touch-7b",
               "otaUrl": "https://github.com/dirkwa/espos-p4-cockpit/releases/download/v1.12.0/p4_cockpit-v1.12.0-7b-ota.bin",
-              "otaWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-p4-cockpit/release-assets/v1.12.0/p4_cockpit-v1.12.0-7b-ota.bin",
               "otaBytes": 3084288,
               "otaSha256": "a5ca469edda594cd01b1d83a39f7dc6aa3598a4de1c6047f4653c39696f20f5c",
               "mergedUrl": "https://github.com/dirkwa/espos-p4-cockpit/releases/download/v1.12.0/p4_cockpit-v1.12.0-7b-merged.bin",
-              "mergedWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-p4-cockpit/release-assets/v1.12.0/p4_cockpit-v1.12.0-7b-merged.bin",
               "mergedBytes": 15036742,
               "mergedSha256": "fe5846c87375b192c6abd0f1e3ff61dd8c024f9f33139677b4eb6f8b2f4f4c42"
             },
@@ -2211,11 +2244,9 @@
               "target": "esp32p4",
               "boardId": "waveshare-p4-touch-x-7",
               "otaUrl": "https://github.com/dirkwa/espos-p4-cockpit/releases/download/v1.12.0/p4_cockpit-v1.12.0-x7-ota.bin",
-              "otaWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-p4-cockpit/release-assets/v1.12.0/p4_cockpit-v1.12.0-x7-ota.bin",
               "otaBytes": 3084288,
               "otaSha256": "de3be1c4b626f9ce1ef1b6dc8f8d894a8ac05d3539b6f4dbd1e7f6436db7f7d8",
               "mergedUrl": "https://github.com/dirkwa/espos-p4-cockpit/releases/download/v1.12.0/p4_cockpit-v1.12.0-x7-merged.bin",
-              "mergedWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-p4-cockpit/release-assets/v1.12.0/p4_cockpit-v1.12.0-x7-merged.bin",
               "mergedBytes": 15036742,
               "mergedSha256": "1c40f51d07fae9b1c95f64063cee9d5c869e30bcd460afd6c192db6093f575cb"
             }
@@ -5803,7 +5834,7 @@
           "name": "P4 Cockpit",
           "boardId": "waveshare-p4-touch-7b",
           "support": "tested",
-          "downloads": 64
+          "downloads": 67
         },
         {
           "id": "ble-gateway",
@@ -5933,7 +5964,7 @@
           "id": "waveshare-p4-touch-7b",
           "name": "Waveshare ESP32-P4 7-inch touch display (7B, 1024x600)",
           "fits": true,
-          "downloads": 64,
+          "downloads": 67,
           "support": "tested"
         },
         {
@@ -6052,7 +6083,7 @@
           "id": "waveshare-p4-touch-7b",
           "name": "Waveshare ESP32-P4 7-inch touch display (7B, 1024x600)",
           "fits": true,
-          "downloads": 74,
+          "downloads": 77,
           "support": "tested"
         },
         {
