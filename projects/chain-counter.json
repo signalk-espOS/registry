@@ -1,0 +1,36 @@
+{
+  "id": "chain-counter",
+  "app": "chain_counter",
+  "name": "Chain Counter",
+  "summary": "Measures deployed anchor chain and publishes it to Signal K and NMEA 2000",
+  "description": "A Hall sensor measures chain travel. The counter uses the UP and DOWN input signals to determine direction and saves the measured length across restarts. On HALMET, NMEA 2000 and the local web page work without a Signal K server. HALMET can also drive two external windlass relays using hold-to-run commands. Relay control is off by default and requires an espOS API key.",
+  "repo": "macjl/SensESP-chain-counter",
+  "homepage": "https://github.com/macjl/SensESP-chain-counter#readme",
+  "license": "Apache-2.0",
+  "signingKeyId": "0474d88a34f34210",
+  "targets": ["esp32", "esp32c3"],
+  "boards": [
+    {
+      "id": "hatlabs-halmet",
+      "target": "esp32",
+      "assetSegment": "esp32",
+      "flashMinBytes": 16777216,
+      "support": "tested",
+      "notes": "ESP32 revision 3 or newer. HALMET defaults map UP, DOWN, Hall and RESET to DI1–DI4. USB, OTA and web UI tested. Relay control needs external hardware."
+    },
+    {
+      "id": "esp32c3-devkit",
+      "target": "esp32c3",
+      "assetSegment": "esp32c3",
+      "flashMinBytes": 4194304,
+      "support": "builds",
+      "notes": "Assign the four input GPIOs in the settings. NMEA 2000 requires an external CAN transceiver. Windlass relay control is available on HALMET."
+    }
+  ],
+  "assets": {
+    "ota": "^chain-counter-(?<board>esp32|esp32c3)-v(?<version>[0-9]+\\.[0-9]+\\.[0-9]+)-ota\\.bin$",
+    "merged": "^chain-counter-(?<board>esp32|esp32c3)-v(?<version>[0-9]+\\.[0-9]+\\.[0-9]+)-merged\\.bin$"
+  },
+  "webAssetsBranch": "release-assets",
+  "channels": ["beta", "stable"]
+}

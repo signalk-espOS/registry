@@ -1,0 +1,11 @@
+{
+  "id": "hatlabs-halmet",
+  "vendor": "Hat Labs",
+  "model": "HALMET",
+  "name": "Hat Labs HALMET",
+  "target": "esp32",
+  "package": "ESP32-WROOM-32E",
+  "flashBytes": 16777216,
+  "features": ["wifi", "ble", "can", "digital-inputs"],
+  "notes": "See the Hat Labs HALMET hardware guide for the isolated digital inputs and the NMEA 2000 connector."
+}
