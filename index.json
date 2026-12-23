@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:16:12.842Z",
+  "updated": "2026-12-23T19:56:53.971Z",
   "esposLatest": "0.45.1",
   "projects": [
     {
@@ -2229,6 +2229,122 @@
               "mergedUrl": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v0.3.0/ble-gateway-esp32s3-v0.3.0-merged.bin",
               "mergedBytes": 6225920,
               "mergedSha256": "aff5e9dbc4a046a7745be738d1057e9c5b9f85c548b67dcf2e8e5c3a41e85321"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chain-counter",
+      "app": "chain_counter",
+      "name": "Chain Counter",
+      "summary": "Measures deployed anchor chain and publishes it to Signal K and NMEA 2000",
+      "description": "A Hall sensor measures chain travel. The counter uses the UP and DOWN input signals to determine direction and saves the measured length across restarts. On HALMET, NMEA 2000 and the local web page work without a Signal K server. HALMET can also drive two external windlass relays using hold-to-run commands. Relay control is off by default and requires an espOS API key.",
+      "repo": "macjl/SensESP-chain-counter",
+      "homepage": "https://github.com/macjl/SensESP-chain-counter#readme",
+      "license": "Apache-2.0",
+      "signingKeyId": "0474d88a34f34210",
+      "targets": [
+        "esp32",
+        "esp32c3"
+      ],
+      "boards": [
+        {
+          "id": "hatlabs-halmet",
+          "target": "esp32",
+          "assetSegment": "esp32",
+          "flashMinBytes": 16777216,
+          "support": "tested",
+          "notes": "See the Hat Labs HALMET hardware guide for the isolated digital inputs and the NMEA 2000 connector. ESP32 revision 3 or newer. HALMET defaults map UP, DOWN, Hall and RESET to DI1–DI4. USB, OTA and web UI tested. Relay control needs external hardware.",
+          "name": "Hat Labs HALMET"
+        },
+        {
+          "id": "esp32c3-devkit",
+          "target": "esp32c3",
+          "assetSegment": "esp32c3",
+          "flashMinBytes": 4194304,
+          "support": "builds",
+          "notes": "Assign the four input GPIOs in the settings. NMEA 2000 requires an external CAN transceiver. Windlass relay control is available on HALMET.",
+          "name": "ESP32-C3 development board"
+        }
+      ],
+      "assets": {
+        "ota": "^chain-counter-(?<board>esp32|esp32c3)-v(?<version>[0-9]+\\.[0-9]+\\.[0-9]+)-ota\\.bin$",
+        "merged": "^chain-counter-(?<board>esp32|esp32c3)-v(?<version>[0-9]+\\.[0-9]+\\.[0-9]+)-merged\\.bin$"
+      },
+      "webAssetsBranch": "release-assets",
+      "channels": [
+        "beta",
+        "stable"
+      ],
+      "releases": [
+        {
+          "version": "0.4.1",
+          "tag": "v0.4.1",
+          "espos": "0.45.1",
+          "channel": "beta",
+          "publishedAt": "2026-12-22T07:06:58Z",
+          "notes": "Updates Chain Counter to espOS 0.45.1, which fixes subscription removal with Signal K Server 2.39.",
+          "notesUrl": "https://github.com/macjl/SensESP-chain-counter/releases/tag/v0.4.1",
+          "builds": [
+            {
+              "target": "esp32",
+              "boardId": "hatlabs-halmet",
+              "otaUrl": "https://github.com/macjl/SensESP-chain-counter/releases/download/v0.4.1/chain-counter-esp32-v0.4.1-ota.bin",
+              "otaWebUrl": "https://raw.githubusercontent.com/macjl/SensESP-chain-counter/release-assets/v0.4.1/chain-counter-esp32-v0.4.1-ota.bin",
+              "otaBytes": 1445888,
+              "otaSha256": "77289362d461d5bf5bd64844ea453b6ec60a42487d5fbd5d55203b44cec1d195",
+              "mergedUrl": "https://github.com/macjl/SensESP-chain-counter/releases/download/v0.4.1/chain-counter-esp32-v0.4.1-merged.bin",
+              "mergedWebUrl": "https://raw.githubusercontent.com/macjl/SensESP-chain-counter/release-assets/v0.4.1/chain-counter-esp32-v0.4.1-merged.bin",
+              "mergedBytes": 15728640,
+              "mergedSha256": "43d91961305c4e2bf4be69a21b8177a561381577a803c6bc7d09006c150d1946"
+            },
+            {
+              "target": "esp32c3",
+              "boardId": "esp32c3-devkit",
+              "otaUrl": "https://github.com/macjl/SensESP-chain-counter/releases/download/v0.4.1/chain-counter-esp32c3-v0.4.1-ota.bin",
+              "otaWebUrl": "https://raw.githubusercontent.com/macjl/SensESP-chain-counter/release-assets/v0.4.1/chain-counter-esp32c3-v0.4.1-ota.bin",
+              "otaBytes": 1511424,
+              "otaSha256": "1f5b334ac2a0d9229c954dc600eadf827ae5ef7a5d07712c341ed2ea12440fec",
+              "mergedUrl": "https://github.com/macjl/SensESP-chain-counter/releases/download/v0.4.1/chain-counter-esp32c3-v0.4.1-merged.bin",
+              "mergedWebUrl": "https://raw.githubusercontent.com/macjl/SensESP-chain-counter/release-assets/v0.4.1/chain-counter-esp32c3-v0.4.1-merged.bin",
+              "mergedBytes": 4128768,
+              "mergedSha256": "c1f42c7baa16286a62f41da3df425c710853f717fac9c310668414c5176a04dd"
+            }
+          ]
+        },
+        {
+          "version": "0.4.0",
+          "tag": "v0.4.0",
+          "espos": "0.45.0",
+          "channel": "beta",
+          "publishedAt": "2026-12-21T23:24:58Z",
+          "notes": "First public preview of Chain Counter on espOS 0.45.0.",
+          "notesUrl": "https://github.com/macjl/SensESP-chain-counter/releases/tag/v0.4.0",
+          "builds": [
+            {
+              "target": "esp32",
+              "boardId": "hatlabs-halmet",
+              "otaUrl": "https://github.com/macjl/SensESP-chain-counter/releases/download/v0.4.0/chain-counter-esp32-v0.4.0-ota.bin",
+              "otaWebUrl": "https://raw.githubusercontent.com/macjl/SensESP-chain-counter/release-assets/v0.4.0/chain-counter-esp32-v0.4.0-ota.bin",
+              "otaBytes": 1445888,
+              "otaSha256": "9cc4a4549ee60a75b77f25ef90b4e959948d026d28d022179cc8234235dd45ad",
+              "mergedUrl": "https://github.com/macjl/SensESP-chain-counter/releases/download/v0.4.0/chain-counter-esp32-v0.4.0-merged.bin",
+              "mergedWebUrl": "https://raw.githubusercontent.com/macjl/SensESP-chain-counter/release-assets/v0.4.0/chain-counter-esp32-v0.4.0-merged.bin",
+              "mergedBytes": 15728640,
+              "mergedSha256": "7b965c180fb5c25559f328cb81af9d0e2ef0afc9f15ec5da784b2aecea4a6f56"
+            },
+            {
+              "target": "esp32c3",
+              "boardId": "esp32c3-devkit",
+              "otaUrl": "https://github.com/macjl/SensESP-chain-counter/releases/download/v0.4.0/chain-counter-esp32c3-v0.4.0-ota.bin",
+              "otaWebUrl": "https://raw.githubusercontent.com/macjl/SensESP-chain-counter/release-assets/v0.4.0/chain-counter-esp32c3-v0.4.0-ota.bin",
+              "otaBytes": 1511424,
+              "otaSha256": "1f438e2b1c9010497c9117feb3b89a47bc554466fdc602fdf98a0cad6b416b05",
+              "mergedUrl": "https://github.com/macjl/SensESP-chain-counter/releases/download/v0.4.0/chain-counter-esp32c3-v0.4.0-merged.bin",
+              "mergedWebUrl": "https://raw.githubusercontent.com/macjl/SensESP-chain-counter/release-assets/v0.4.0/chain-counter-esp32c3-v0.4.0-merged.bin",
+              "mergedBytes": 4128768,
+              "mergedSha256": "17782e973c0eeee1224914a8a2693110cb88250f2d15eff4bdccf2043866b712"
             }
           ]
         }
@@ -5317,7 +5433,7 @@
           "assetSegment": "esp32c5",
           "flashMinBytes": 16777216,
           "notes": "WiFi on 2.4 and 5 GHz. Sold as N16R8 (8 MB PSRAM) and N16R4 (4 MB); the -M versions come with the pin headers soldered on. Joins a 2.4 or 5 GHz Wi-Fi network; Zigbee itself is always on 2.4 GHz.",
-          "support": "builds",
+          "support": "tested",
           "name": "Waveshare ESP32-C5 dual-band WiFi 6 development board",
           "buyUrl": "https://www.waveshare.com/esp32-c5-wifi6-kit-n16r4.htm"
         },
@@ -5938,7 +6054,7 @@
           "id": "ble-gateway",
           "name": "BLE Gateway",
           "boardId": "esp32-devkit",
-          "downloads": 57
+          "downloads": 59
         },
         {
           "id": "nmea-gateway",
@@ -5976,6 +6092,13 @@
           "boardId": "esp32c3-devkit",
           "support": "builds",
           "downloads": 15
+        },
+        {
+          "id": "chain-counter",
+          "name": "Chain Counter",
+          "boardId": "esp32c3-devkit",
+          "support": "builds",
+          "downloads": 4
         }
       ]
     },
@@ -6058,6 +6181,31 @@
           "boardId": "esp32s3-devkit",
           "support": "tested",
           "downloads": 13
+        }
+      ]
+    },
+    {
+      "id": "hatlabs-halmet",
+      "vendor": "Hat Labs",
+      "model": "HALMET",
+      "name": "Hat Labs HALMET",
+      "target": "esp32",
+      "package": "ESP32-WROOM-32E",
+      "flashBytes": 16777216,
+      "features": [
+        "wifi",
+        "ble",
+        "can",
+        "digital-inputs"
+      ],
+      "notes": "See the Hat Labs HALMET hardware guide for the isolated digital inputs and the NMEA 2000 connector.",
+      "projects": [
+        {
+          "id": "chain-counter",
+          "name": "Chain Counter",
+          "boardId": "hatlabs-halmet",
+          "support": "tested",
+          "downloads": 6
         }
       ]
     },
@@ -6171,7 +6319,7 @@
           "id": "zigbee-coordinator",
           "name": "Zigbee Coordinator",
           "boardId": "waveshare-esp32-c5-wifi6-kit",
-          "support": "builds",
+          "support": "tested",
           "downloads": 38
         },
         {
@@ -6329,7 +6477,7 @@
           "id": "8relay",
           "name": "8-Relay Switch Bank",
           "boardId": "waveshare-esp32-s3-eth-8di-8ro-c",
-          "downloads": 103
+          "downloads": 105
         }
       ]
     }
@@ -6417,7 +6565,7 @@
           "id": "esp32-devkit",
           "name": "ESP32 development board",
           "fits": true,
-          "downloads": 57
+          "downloads": 59
         },
         {
           "id": "esp32c6-devkit",
@@ -6450,7 +6598,7 @@
           "id": "waveshare-esp32-s3-eth-8di-8ro-c",
           "name": "Waveshare ESP32-S3 8-relay board with Ethernet and CAN",
           "fits": true,
-          "downloads": 103
+          "downloads": 105
         }
       ]
     },
@@ -6533,7 +6681,7 @@
           "name": "Waveshare ESP32-C5 dual-band WiFi 6 development board",
           "fits": true,
           "downloads": 38,
-          "support": "builds"
+          "support": "tested"
         },
         {
           "id": "esp32c6-devkit",
