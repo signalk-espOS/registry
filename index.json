@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T00:58:31.281Z",
+  "updated": "2026-12-23T10:16:12.842Z",
   "esposLatest": "0.45.1",
   "projects": [
     {
@@ -36,6 +36,25 @@
       },
       "webAssetsBranch": "release-assets",
       "releases": [
+        {
+          "version": "0.5.0-testing.2",
+          "tag": "v0.5.0-testing.2",
+          "channel": "beta",
+          "publishedAt": "2026-12-23T09:23:02Z",
+          "notes": "Full Changelog:",
+          "notesUrl": "https://github.com/BoatHacks/signalk-espOS-8relay/releases/tag/v0.5.0-testing.2",
+          "builds": [
+            {
+              "target": "esp32s3",
+              "otaUrl": "https://github.com/BoatHacks/signalk-espOS-8relay/releases/download/v0.5.0-testing.2/signalk-espOS-8relay-v0.5.0-testing.2-ota.bin",
+              "otaBytes": 1839104,
+              "otaSha256": "194cc41f629a69c4b30d85f8f6f20b2e78e3dee32f72ff3a15d114ad952c355c",
+              "mergedUrl": "https://github.com/BoatHacks/signalk-espOS-8relay/releases/download/v0.5.0-testing.2/signalk-espOS-8relay-v0.5.0-testing.2-merged.bin",
+              "mergedBytes": 15663104,
+              "mergedSha256": "d19d7a2338dd3f748609a8705e677058b54c29bbc93ff1cf4b1c3f9de32f745e"
+            }
+          ]
+        },
         {
           "version": "0.5.0-testing.1",
           "tag": "v0.5.0-testing.1",
@@ -6204,7 +6223,7 @@
           "name": "P4 Cockpit",
           "boardId": "waveshare-p4-touch-7b",
           "support": "tested",
-          "downloads": 74
+          "downloads": 77
         },
         {
           "id": "ble-gateway",
@@ -6251,7 +6270,7 @@
           "id": "cockpit",
           "name": "P4 Cockpit",
           "boardId": "waveshare-p4-touch-x-7",
-          "downloads": 71
+          "downloads": 73
         },
         {
           "id": "ble-gateway",
@@ -6310,7 +6329,7 @@
           "id": "8relay",
           "name": "8-Relay Switch Bank",
           "boardId": "waveshare-esp32-s3-eth-8di-8ro-c",
-          "downloads": 99
+          "downloads": 103
         }
       ]
     }
@@ -6334,7 +6353,7 @@
           "id": "waveshare-p4-touch-7b",
           "name": "Waveshare ESP32-P4 7-inch touch display (7B, 1024x600)",
           "fits": true,
-          "downloads": 74,
+          "downloads": 77,
           "support": "tested"
         },
         {
@@ -6348,7 +6367,7 @@
           "id": "waveshare-p4-touch-x-7",
           "name": "Waveshare ESP32-P4 7-inch touch display (X series, 720x1280)",
           "fits": true,
-          "downloads": 71
+          "downloads": 73
         }
       ]
     },
@@ -6431,7 +6450,7 @@
           "id": "waveshare-esp32-s3-eth-8di-8ro-c",
           "name": "Waveshare ESP32-S3 8-relay board with Ethernet and CAN",
           "fits": true,
-          "downloads": 99
+          "downloads": 103
         }
       ]
     },
@@ -6453,14 +6472,14 @@
           "id": "waveshare-p4-touch-7b",
           "name": "Waveshare ESP32-P4 7-inch touch display (7B, 1024x600)",
           "fits": true,
-          "downloads": 86,
+          "downloads": 89,
           "support": "tested"
         },
         {
           "id": "waveshare-p4-touch-x-7",
           "name": "Waveshare ESP32-P4 7-inch touch display (X series, 720x1280)",
           "fits": false,
-          "downloads": 71
+          "downloads": 73
         },
         {
           "id": "esp32-devkit",
