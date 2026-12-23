@@ -18,7 +18,7 @@
       "assetSegment": "esp32c5",
       "flashMinBytes": 16777216,
       "notes": "Joins a 2.4 or 5 GHz Wi-Fi network; Zigbee itself is always on 2.4 GHz.",
-      "support": "builds"
+      "support": "tested"
     },
     {
       "id": "esp32c6-devkit",
