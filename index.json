@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-26T13:17:11.754Z",
+  "updated": "2026-12-26T18:13:43.969Z",
   "esposLatest": "0.45.1",
   "projects": [
     {
@@ -36,6 +36,25 @@
       },
       "webAssetsBranch": "release-assets",
       "releases": [
+        {
+          "version": "0.5.0-testing.4",
+          "tag": "v0.5.0-testing.4",
+          "channel": "beta",
+          "publishedAt": "2026-12-26T14:41:07Z",
+          "notes": "",
+          "notesUrl": "https://github.com/BoatHacks/signalk-espOS-8relay/releases/tag/v0.5.0-testing.4",
+          "builds": [
+            {
+              "target": "esp32s3",
+              "otaUrl": "https://github.com/BoatHacks/signalk-espOS-8relay/releases/download/v0.5.0-testing.4/signalk-espOS-8relay-v0.5.0-testing.4-ota.bin",
+              "otaBytes": 1839104,
+              "otaSha256": "4535f16aadcb99532ec0b91c3df92635ccb180cc5c447546f780174fcfb95307",
+              "mergedUrl": "https://github.com/BoatHacks/signalk-espOS-8relay/releases/download/v0.5.0-testing.4/signalk-espOS-8relay-v0.5.0-testing.4-merged.bin",
+              "mergedBytes": 15663104,
+              "mergedSha256": "1a3f93e9267a7baae7a1683f7fb2b2411e6b6429a64646361a8ce95b23392681"
+            }
+          ]
+        },
         {
           "version": "0.4.1",
           "tag": "v0.4.1",
@@ -6546,7 +6565,7 @@
           "id": "8relay",
           "name": "8-Relay Switch Bank",
           "boardId": "waveshare-esp32-s3-eth-8di-8ro-c",
-          "downloads": 110
+          "downloads": 111
         }
       ]
     }
@@ -6667,7 +6686,7 @@
           "id": "waveshare-esp32-s3-eth-8di-8ro-c",
           "name": "Waveshare ESP32-S3 8-relay board with Ethernet and CAN",
           "fits": true,
-          "downloads": 110
+          "downloads": 111
         }
       ]
     },
