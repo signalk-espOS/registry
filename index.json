@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T06:15:03.868Z",
+  "updated": "2026-12-26T13:17:11.754Z",
   "esposLatest": "0.45.1",
   "projects": [
     {
@@ -6123,7 +6123,7 @@
           "id": "ble-gateway",
           "name": "BLE Gateway",
           "boardId": "esp32-devkit",
-          "downloads": 61
+          "downloads": 63
         },
         {
           "id": "nmea-gateway",
@@ -6194,7 +6194,7 @@
           "id": "ble-gateway",
           "name": "BLE Gateway",
           "boardId": "esp32c6-devkit",
-          "downloads": 56
+          "downloads": 58
         },
         {
           "id": "zigbee-coordinator",
@@ -6235,7 +6235,7 @@
           "id": "ble-gateway",
           "name": "BLE Gateway",
           "boardId": "esp32s3-devkit",
-          "downloads": 56
+          "downloads": 58
         },
         {
           "id": "nmea-gateway",
@@ -6396,7 +6396,7 @@
           "name": "BLE Gateway",
           "boardId": "waveshare-esp32-c5-wifi6-kit",
           "support": "tested",
-          "downloads": 25
+          "downloads": 27
         },
         {
           "id": "nmea-gateway",
@@ -6604,7 +6604,7 @@
           "id": "waveshare-esp32-c5-wifi6-kit",
           "name": "Waveshare ESP32-C5 dual-band WiFi 6 development board",
           "fits": true,
-          "downloads": 25,
+          "downloads": 27,
           "support": "tested",
           "reason": "Dual-band WiFi: joins a 5 GHz network, which the other boards here cannot."
         },
@@ -6634,20 +6634,20 @@
           "id": "esp32-devkit",
           "name": "ESP32 development board",
           "fits": true,
-          "downloads": 61
+          "downloads": 63
         },
         {
           "id": "esp32c6-devkit",
           "name": "ESP32-C6 development board",
           "fits": true,
-          "downloads": 56,
+          "downloads": 58,
           "reason": "The cheapest way to start: get the 8 MB version (N8 in the name), as the gateway does not fit in 4 MB."
         },
         {
           "id": "esp32s3-devkit",
           "name": "ESP32-S3 development board",
           "fits": true,
-          "downloads": 56
+          "downloads": 58
         }
       ]
     },
